@@ -2,8 +2,8 @@ GENERATE-LOAD-SCRIPTS: ON
 STORAGE: NONE
 GITHUB
   remote: fsprojects/FSharp.TypeProviders.SDK
-    src/ProvidedTypes.fs (2505f6077adfa560d1d668002d44643a32f21744)
-    src/ProvidedTypes.fsi (2505f6077adfa560d1d668002d44643a32f21744)
+    src/ProvidedTypes.fs (da1c09de3cd579082518703dd582acba7d7e83e8)
+    src/ProvidedTypes.fsi (da1c09de3cd579082518703dd582acba7d7e83e8)
 GROUP Build
 STORAGE: NONE
 NUGET

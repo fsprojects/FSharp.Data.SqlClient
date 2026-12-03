@@ -1,8 +1,8 @@
 source https://www.nuget.org/api/v2/
 generate_load_scripts: on
 storage: none
-github fsprojects/FSharp.TypeProviders.SDK:2505f6077adfa560d1d668002d44643a32f21744 src/ProvidedTypes.fsi
-github fsprojects/FSharp.TypeProviders.SDK:2505f6077adfa560d1d668002d44643a32f21744 src/ProvidedTypes.fs
+github fsprojects/FSharp.TypeProviders.SDK:da1c09de3cd579082518703dd582acba7d7e83e8 src/ProvidedTypes.fsi
+github fsprojects/FSharp.TypeProviders.SDK:da1c09de3cd579082518703dd582acba7d7e83e8 src/ProvidedTypes.fs
 
 group Build
 	source https://www.nuget.org/api/v2/
